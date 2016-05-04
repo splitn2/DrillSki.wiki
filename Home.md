@@ -1,4 +1,4 @@
-**Welcome to the DrillSki wiki!**
+# **Welcome to the DrillSki wiki!** 
 
 An open source collection of snow ski binding mounting information, with tools to create pdf templates and output gcode for direct cnc drill. Enter your boot sole length and the binding model and out pops the info you need ready to go mount your bindings.
 
