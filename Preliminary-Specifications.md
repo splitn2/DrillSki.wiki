@@ -11,5 +11,6 @@
 * Do it all in the cloud? Can it be hosted somewhere public?
 * Use JSCUT to do the gcode, other libraries to create pdf and dxf maybe?
 * Make it as simple as other small crafty web based apps like easel (Inventables)
+* Need to define the table including such things as how each screw hole position is defined in x and y and also z (depth from top of ski)
 
 
