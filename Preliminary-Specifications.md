@@ -1,0 +1,15 @@
+**Inputs**
+* Table of binding models, year, including being able to add new bindings - add to an online database or do we add it to the Git and recompile ? There must be a smart way.....
+* Customer specific boot sole length
+
+**Outputs**
+* PDF with scaling ruler, including instructions printed on template also
+* CNC G-code in mm and inches
+* CAD DXF format
+
+**How**?
+* Do it all in the cloud? Can it be hosted somewhere public?
+* Use JSCUT to do the gcode, other libraries to create pdf and dxf maybe?
+* Make it as simple as other small crafty web based apps like easel (Inventables)
+
+
